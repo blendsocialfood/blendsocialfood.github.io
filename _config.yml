@@ -1,0 +1,3 @@
+# GitHub Pages: publicar la carpeta .well-known (Jekyll la ignora por defecto)
+include:
+  - ".well-known"
